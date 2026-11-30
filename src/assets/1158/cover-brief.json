@@ -1,0 +1,49 @@
+{
+  "article_title": "用纯 C# 写 WinUI：Reactor 适合谁",
+  "cover_type": "release",
+  "core_theme": "微软发布实验性框架 Microsoft.UI.Reactor，用纯 C# 和 MVU 描述 WinUI 界面，并与 XAML 共存",
+  "reader_takeaway": "了解 Reactor 的写法、运行方式、与 XAML 的关系，以及实验阶段的边界",
+  "summary_angle": "多文件的 XAML 方式与单文件的 C# 方式在同一间工作间里共存，中间有桥相连",
+  "narrative_flow": "before-after",
+  "information_blocks": [
+    {
+      "role": "contrast",
+      "source_anchor": "XAML + MVVM 至少需要五个文件和一个项目",
+      "visual_idea": "左侧五张用绳子捆在一起的纸和一个档案盒"
+    },
+    {
+      "role": "mechanism",
+      "source_anchor": "一个 .cs 文件描述界面，渲染真正的 WinUI 控件",
+      "visual_idea": "中央工匠展开一卷长纸，直接送进发光的窗口框"
+    },
+    {
+      "role": "takeaway",
+      "source_anchor": "Reactor 与 XAML 在同一进程、同一视觉树共存，可双向嵌入",
+      "visual_idea": "一座小桥连通两张工作台，小人搬着包裹往来"
+    }
+  ],
+  "main_metaphor": "一卷长纸代替一摞文件，两种做法由桥连通",
+  "primary_subject": "flat pixel-art craftsperson unrolling a single scroll into a glowing window frame",
+  "subject_action": "展开长纸，纸上的内容直接成为窗口里的原生控件",
+  "composition": "宽画幅，左侧旧做法，中央主体，桥连接两侧，共享同一间工作间",
+  "base_style": "product-poster style illustration",
+  "selected_style": "HD-2D",
+  "selected_style_prompt_descriptor": "2D pixel-art subjects with crisp stepped silhouettes and deliberate pixel clusters, integrated into a volumetric 3D environment with stylized pixel-textured surfaces, coherent perspective and foreground-midground-background depth, shared directional lighting and grounded contact/cast shadows, a sharp focal plane with restrained depth of field where helpful, controlled highlights and subtle atmospheric separation, a scene-specific palette, readable at thumbnail size; no voxel-built characters, no smooth plastic figurines, no full-frame mosaic filter, no excessive bloom or blur",
+  "selected_style_reason": "采用仓库默认 HD-2D 风格。",
+  "style_safety_note": "原创像素场景和物件，不复刻具体游戏、角色或素材，不使用微软或 Windows 标志。",
+  "allowed_visible_text": [],
+  "color_palette": ["deep teal", "warm amber", "desaturated slate"],
+  "avoid": [
+    "文字",
+    "标志",
+    "Windows 徽标",
+    "浮空图标",
+    "仪表盘",
+    "代码",
+    "塑料玩偶质感"
+  ],
+  "reference_strategy": "纯文本生成",
+  "draft_goal": "缩略图上读出五张纸与一卷长纸的对比，以及两者之间的桥",
+  "revision_targets": ["主体清楚", "前中后层次"],
+  "final_prompt": "Wide 2.35:1 HD-2D editorial cover. Workshop with three beats: left bench with five paper sheets tied by string and a small filing box (multi-file XAML); center a pixel-art craftsperson unrolling one long scroll into a glowing amber window frame holding blank native-looking buttons and a toggle (single-file C# UI); a wooden footbridge connecting both benches with a small figure carrying a parcel (coexistence). Deep teal, warm amber, desaturated slate; upper-left light, contact shadows, restrained depth of field. 2D pixel-art subjects with crisp stepped silhouettes integrated into a volumetric 3D environment with coherent perspective and shared lighting. No text, numbers, labels, logos, code, screenshots, dashboards, watermarks."
+}
