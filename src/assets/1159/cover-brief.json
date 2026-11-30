@@ -1,0 +1,60 @@
+{
+  "article_title": "大模型加速数学证明后，可形式化验证的主流语言卡在哪",
+  "cover_type": "analysis",
+  "core_theme": "大模型加速数学定理证明后，打造可形式化验证的主流编程语言仍受制于规格偏差、证明修复、语言语义与生态互操作等语言设计硬取舍",
+  "reader_takeaway": "看清形式化验证在数学证明与软件工程之间的鸿沟，掌握语言设计取舍与三类核心逻辑的适用边界",
+  "summary_angle": "左岸是稳固完成的数学定理证明，右岸是不断变动的软件工程代码，中间横亘着语义、证明修复与生态互操作等工程桥梁",
+  "narrative_flow": "conflict-to-resolution",
+  "information_blocks": [
+    {
+      "role": "contrast",
+      "source_anchor": "Proof Repair：数学定理证完即基本定型，而软件需求持续变化",
+      "visual_idea": "左侧稳固石台上的静态发光数学定理石碑，象征完成后相对稳定的数学证明",
+      "visible_label": "数学证明"
+    },
+    {
+      "role": "problem",
+      "source_anchor": "Proof Repair 与 Semantics of Languages：代码微调会破坏旧证明并暴露语义复杂度",
+      "visual_idea": "中央石桥上，一名二维像素工程师正在重新对齐因改动而错位的证明砖块与齿轮接口",
+      "visible_label": "证明修复"
+    },
+    {
+      "role": "mechanism",
+      "source_anchor": "More on our Tools：Temporal Logic、Separation Logic、Higher-Order Dependently Typed Logic",
+      "visual_idea": "右侧持续改建的软件工坊由三座不同光色的逻辑石柱支撑，对应三类核心逻辑体系",
+      "visible_label": "三类逻辑"
+    }
+  ],
+  "main_metaphor": "从静态数学定理高台通往持续演进的软件工程工坊之间，需要跨越语义定义与证明修复的悬桥",
+  "primary_subject": "站在中央石桥上的二维像素工程师（清晰阶梯轮廓与像素色块），手持工具在变动的代码块与证明石块之间重新对齐连接",
+  "subject_action": "在石桥中段俯身对接错位的证明模块，脚下带清晰接触阴影，桥面连接左侧静态数学高台与右侧软件工坊",
+  "composition": "轻微俯视斜侧视角的 2.35:1 宽幅左右对照构图：前景左右石栏框景，中景清晰呈现左侧数学高台、中央像素工程师与桥面接口、右侧三座逻辑灯柱支撑的软件工坊，远景柔和分层",
+  "base_style": "conceptual editorial illustration",
+  "selected_style": "HD-2D",
+  "selected_style_prompt_descriptor": "2D pixel-art subjects with crisp stepped silhouettes and deliberate pixel clusters, integrated into a volumetric 3D environment with stylized pixel-textured surfaces, coherent perspective and foreground-midground-background depth, shared directional lighting and grounded contact/cast shadows, a sharp focal plane with restrained depth of field where helpful, controlled highlights and subtle atmospheric separation, a scene-specific palette, readable at thumbnail size; no voxel-built characters, no smooth plastic figurines, no full-frame mosaic filter, no excessive bloom or blur",
+  "selected_style_reason": "采用仓库默认 HD-2D 风格",
+  "style_safety_note": "以二维像素主体、三维空间层次和共同光影特征描述，不复刻具体游戏场景、角色或素材",
+  "allowed_visible_text": ["数学证明", "证明修复", "三类逻辑"],
+  "color_palette": ["深石板蓝", "暖琥珀金", "青碧翡翠", "米白石色"],
+  "avoid": [
+    "漂浮芯片",
+    "无意义代码雨",
+    "霓虹高楼背景",
+    "赛博朋克紫蓝光污染",
+    "通用机器人站姿",
+    "塑料玩偶或黏土人物",
+    "体素方块人物",
+    "全图马赛克滤镜",
+    "过强泛光或整图虚化",
+    "海报大标题或英文口号",
+    "假图表或假界面截图"
+  ],
+  "reference_strategy": "纯文本生成，并在检查首轮成图后按需做定向精修",
+  "draft_goal": "验证左右对照构图、中央像素工程师与三类逻辑灯柱的叙事清晰度，以及 HD-2D 像素主体与三维光影融合度",
+  "revision_targets": [
+    "修正像素主体轮廓避免塑料感",
+    "简化背景杂物确保小图可读",
+    "校准三处中文短标签清晰无乱码"
+  ],
+  "final_prompt": "Use case: infographic-story. Asset type: wide cover illustration, aspect ratio 2.35:1, for a Chinese tech blog article. Primary request: Create a wide cinematic infographic-story cover illustration that summarizes why building a mainstream formally verifiable programming language faces hard language-design trade-offs even after LLMs accelerate math proofs. Summary angle: on the left sits a finished, stable mathematical proof monument; on the right stands an evolving software engineering workshop; spanning the gap in the center is a stone bridge where code changes break proofs and require constant proof repair. Narrative flow: conflict-to-resolution across a 2.35:1 wide frame with one dominant focal subject in the center and three source-grounded narrative beats. Information blocks: (1) Left stone terrace with a serene, completed geometric theorem tablet glowing softly in warm amber, with a small clean Chinese tag '数学证明'; (2) Center bridge where a flat 2D pixel-art engineer kneels to realign shifting stone proof blocks and mechanical joints that slipped apart during software changes, with a small clean Chinese tag '证明修复'; (3) Right terraced software workshop actively under modular construction, supported by three distinct teal-and-amber logic pillars representing temporal, separation, and dependent-type logics, with a small clean Chinese tag '三类逻辑'. Main metaphor: bridging static mathematical certainty and constantly changing real-world software engineering. Subject: a flat 2D pixel-art software engineer with crisp stepped silhouettes and deliberate pixel clusters, leaning forward to fit a glowing proof block into a shifting bridge joint, firmly grounded with clear contact shadows. Composition/framing: slightly elevated three-quarter wide 2.35:1 view, left-to-right contrast framing; foreground stone ledges frame the bottom corners softly, the midground bridge, engineer, theorem tablet, and three logic pillars remain tack-sharp on the focal plane, and a quiet slate-blue misty valley sits in the background for depth. Scene integration: directional warm-amber sunlight from the upper left illuminates both the 2D pixel-art engineer and the volumetric 3D stone platforms, wooden scaffolding, and stylized pixel-textured masonry, casting consistent grounded shadows across the bridge floor. Style/medium: combine conceptual editorial illustration with 2D pixel-art subjects with crisp stepped silhouettes and deliberate pixel clusters, integrated into a volumetric 3D environment with stylized pixel-textured surfaces, coherent perspective and foreground-midground-background depth, shared directional lighting and grounded contact/cast shadows, a sharp focal plane with restrained depth of field where helpful, controlled highlights and subtle atmospheric separation, a scene-specific palette, readable at thumbnail size; no voxel-built characters, no smooth plastic figurines, no full-frame mosaic filter, no excessive bloom or blur. Do not imitate a specific brand, studio, or living artist. Color palette: deep slate blue, warm amber gold, muted teal-jade, and warm ivory stone. Visible text policy: allow ONLY the three tiny clean Chinese labels '数学证明', '证明修复', and '三类逻辑' placed neatly on small stone/wood callout plaques near each beat. No poster title, no long sentences, no English slogans, no fake UI labels, no fake chart axes, no fake architecture node names. Constraints: no watermark, no prompt residue, no screenshots, no dashboards, no fake diagrams, no fake charts, no fake terminal output, no fabricated metrics, no unrelated icon collage, no decorative clutter. Avoid floating microchips, matrix code rain, neon cyberpunk skyscrapers, purple-blue neon glow, generic standing robots, plastic toy figurines, voxel characters, full-frame pixelation filter, excessive bloom or blur."
+}
