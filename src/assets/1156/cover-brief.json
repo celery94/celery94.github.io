@@ -1,0 +1,41 @@
+{
+  "article_title": ".NET 11 Runtime Async 改变了什么",
+  "cover_type": "release",
+  "core_theme": "async 方法的挂起与恢复从编译器状态机转给 .NET 11 运行时",
+  "reader_takeaway": "看清 Runtime Async 带来的 IL、堆栈和调试变化，以及预览阶段的使用边界",
+  "summary_angle": "笨重的状态机被推走，运行时用书签保存整条调用栈并原样恢复",
+  "narrative_flow": "before-after",
+  "information_blocks": [
+    {
+      "role": "contrast",
+      "source_anchor": "编译器生成状态机，MoveNext 477 字节 IL，14 个类型",
+      "visual_idea": "左侧堆满齿轮和档案柜的旧机器被推车运走"
+    },
+    {
+      "role": "mechanism",
+      "source_anchor": "flags(2000) 与 AsyncHelpers.Await，运行时保存栈帧并恢复",
+      "visual_idea": "中央管理员用琥珀色书签夹住纸卷的挂起位置"
+    },
+    {
+      "role": "takeaway",
+      "source_anchor": "堆栈只剩你写的方法，调试器停在原方法",
+      "visual_idea": "纸卷从前台桌连续铺到后台桌，没有断裂"
+    }
+  ],
+  "main_metaphor": "用书签暂停并恢复一条完整的纸卷",
+  "primary_subject": "flat pixel-art keeper holding a glowing amber bookmark on a long paper scroll",
+  "subject_action": "在挂起位置夹住书签，纸卷继续连贯地传到后台桌",
+  "composition": "宽画幅，左侧旧机器，中央书签，右后方恢复工作台，共享同一间工作间",
+  "base_style": "editorial technical illustration",
+  "selected_style": "HD-2D",
+  "selected_style_prompt_descriptor": "2D pixel-art subjects with crisp stepped silhouettes and deliberate pixel clusters, integrated into a volumetric 3D environment with stylized pixel-textured surfaces, coherent perspective and foreground-midground-background depth, shared directional lighting and grounded contact/cast shadows, a sharp focal plane with restrained depth of field where helpful, controlled highlights and subtle atmospheric separation, a scene-specific palette, readable at thumbnail size; no voxel-built characters, no smooth plastic figurines, no full-frame mosaic filter, no excessive bloom or blur",
+  "selected_style_reason": "采用仓库默认 HD-2D 风格。",
+  "style_safety_note": "原创像素场景和物件，不复刻具体游戏、角色或素材。",
+  "allowed_visible_text": [],
+  "color_palette": ["deep teal", "warm amber", "desaturated slate"],
+  "avoid": ["文字", "标志", "浮空图标", "仪表盘", "代码", "塑料玩偶质感"],
+  "reference_strategy": "纯文本生成",
+  "draft_goal": "缩略图上读出旧机器被推走、书签保存纸卷这两个动作",
+  "revision_targets": ["主体清楚", "前中后层次"],
+  "final_prompt": "Wide 2.35:1 HD-2D editorial cover. Before-after in one workshop: left, a bulky tangle of gears and filing cabinets (old compiler state machine) wheeled away; center, a flat pixel-art keeper clips a glowing amber bookmark onto a long unbroken paper scroll that runs from a front desk to a back desk (runtime preserves the stack frame and resumes it). Deep teal, warm amber, desaturated slate; upper-left light, contact shadows, restrained depth of field. 2D pixel-art subjects with crisp stepped silhouettes integrated into a volumetric 3D environment with coherent perspective and shared lighting. No text, numbers, labels, logos, code, screenshots, dashboards, watermarks."
+}
