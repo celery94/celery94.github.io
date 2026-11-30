@@ -1,0 +1,49 @@
+{
+  "article_title": "用 Server-Timing 在 DevTools 看后端耗时",
+  "cover_type": "tutorial",
+  "core_theme": "在 ASP.NET Core 中写 Server-Timing 响应头，让后端各环节耗时显示在浏览器 DevTools",
+  "reader_takeaway": "知道怎样记录总耗时、让业务代码追加度量，并限制谁能看到",
+  "summary_angle": "一个请求包裹经过数据库和 API 两站，沿途挂上计时标签，最后由检查员在浏览器一侧读出",
+  "narrative_flow": "3-beat process",
+  "information_blocks": [
+    {
+      "role": "step",
+      "source_anchor": "中间件在请求进入时开始计时，OnStarting 写入 total",
+      "visual_idea": "左侧职员按下秒表，包裹进入传送带"
+    },
+    {
+      "role": "mechanism",
+      "source_anchor": "下游代码通过 HttpContext.Features 追加 db、pricing 等度量",
+      "visual_idea": "档案柜和快递窗口各给包裹挂上一枚琥珀色计时标签"
+    },
+    {
+      "role": "takeaway",
+      "source_anchor": "Chrome、Edge、Firefox 的 DevTools 显示这些度量",
+      "visual_idea": "右侧检查员用放大镜读取包裹上并排的三枚标签"
+    }
+  ],
+  "main_metaphor": "包裹沿途挂计时标签",
+  "primary_subject": "a parcel carrying a row of amber stopwatch tags at the center of a conveyor",
+  "subject_action": "依次经过档案柜和快递窗口，标签逐站增加，最后被检查员读取",
+  "composition": "宽画幅，从左到右三站横向推进，共享同一间工作间",
+  "base_style": "editorial technical illustration",
+  "selected_style": "HD-2D",
+  "selected_style_prompt_descriptor": "2D pixel-art subjects with crisp stepped silhouettes and deliberate pixel clusters, integrated into a volumetric 3D environment with stylized pixel-textured surfaces, coherent perspective and foreground-midground-background depth, shared directional lighting and grounded contact/cast shadows, a sharp focal plane with restrained depth of field where helpful, controlled highlights and subtle atmospheric separation, a scene-specific palette, readable at thumbnail size; no voxel-built characters, no smooth plastic figurines, no full-frame mosaic filter, no excessive bloom or blur",
+  "selected_style_reason": "采用仓库默认 HD-2D 风格。",
+  "style_safety_note": "原创像素场景和物件，不复刻具体游戏、角色或素材。",
+  "allowed_visible_text": [],
+  "color_palette": ["deep teal", "warm amber", "desaturated slate"],
+  "avoid": [
+    "文字",
+    "标志",
+    "浮空图标",
+    "浏览器窗口",
+    "仪表盘",
+    "代码",
+    "塑料玩偶质感"
+  ],
+  "reference_strategy": "纯文本生成",
+  "draft_goal": "缩略图上读出包裹逐站增加标签，最后被检查",
+  "revision_targets": ["主体清楚", "前中后层次"],
+  "final_prompt": "Wide 2.35:1 HD-2D editorial cover. One parcel workshop, three beats left to right: a clerk starts a brass stopwatch as a parcel enters; at a wooden archive cabinet and a courier hatch with a bell the parcel gets amber stopwatch tags clipped on; at the right an inspector with a magnifying glass reads the row of tags. Deep teal, warm amber, desaturated slate; upper-left light, contact shadows, restrained depth of field. 2D pixel-art subjects with crisp stepped silhouettes integrated into a volumetric 3D environment with coherent perspective and shared lighting. No text, numbers, labels, logos, code, screenshots, browser windows, dashboards, watermarks."
+}
