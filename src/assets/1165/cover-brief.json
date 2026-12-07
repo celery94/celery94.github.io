@@ -1,0 +1,54 @@
+{
+  "article_title": ".NET HTTP 弹性｜物流报价超时怎么办",
+  "cover_type": "tutorial",
+  "core_theme": "在物流报价 HTTP 调用中安排重试、总超时和断路器，用固定故障场景验证。",
+  "reader_takeaway": "能解释和实测 503 重试、超时预算以及故障持续时断路后的行为。",
+  "summary_angle": "一次报价请求可以再走几趟，但闸门和总计时约束了尝试范围。",
+  "narrative_flow": "conflict-to-resolution",
+  "information_blocks": [
+    {
+      "role": "problem",
+      "source_anchor": "HTTP resilience：瞬时 503 等错误",
+      "visual_idea": "One pixel parcel faces a small red stop marker at a downstream delivery window"
+    },
+    {
+      "role": "mechanism",
+      "source_anchor": "Standard Resilience Handler：重试与总超时",
+      "visual_idea": "A small physical return loop beside a single grounded clock"
+    },
+    {
+      "role": "takeaway",
+      "source_anchor": "Circuit breaker：失败达到阈值后暂时阻止调用",
+      "visual_idea": "A sturdy closed barrier reserves one lane near the parcel"
+    }
+  ],
+  "main_metaphor": "一条带计时器和闸门的包裹复送轨道",
+  "primary_subject": "向下游投递的二维像素黄色报价包裹",
+  "subject_action": "单个报价包裹进入短回路，计时器和后方闸门控制继续还是停止",
+  "composition": "中央为卡住的报价包裹与机械闸门，前缘是短尝试回路，后景留出安静的出站区域",
+  "base_style": "editorial technical illustration",
+  "selected_style": "HD-2D",
+  "selected_style_prompt_descriptor": "2D pixel-art subjects with crisp stepped silhouettes and deliberate pixel clusters, integrated into a volumetric 3D environment with stylized pixel-textured surfaces, coherent perspective and foreground-midground-background depth, shared directional lighting and grounded contact/cast shadows, a sharp focal plane with restrained depth of field where helpful, controlled highlights and subtle atmospheric separation, a scene-specific palette, readable at thumbnail size; no voxel-built characters, no smooth plastic figurines, no full-frame mosaic filter, no excessive bloom or blur",
+  "selected_style_reason": "采用仓库默认 HD-2D 风格，用同一微缩订单工坊延续系列识别，用本篇独有的工序表现机制。",
+  "style_safety_note": "用二维像素主体、三维微缩空间与共同光源定义风格，所有场景与素材均为原创。",
+  "allowed_visible_text": [],
+  "color_palette": [
+    "burgundy red",
+    "brass amber",
+    "deep desaturated navy",
+    "ochre"
+  ],
+  "avoid": [
+    "英文口号、标题、假界面和伪造数据",
+    "悬浮芯片、塑料玩偶、强虚化",
+    "通用机器人、代码雨、赛博朋克背景"
+  ],
+  "reference_strategy": "纯文本生成",
+  "draft_goal": "主视觉能独立说明一条带计时器和闸门的包裹复送轨道的功能，缩小后仍可看出一次报价请求可以再走几趟，但闸门和总计时约束了尝试范围。",
+  "revision_targets": [
+    "保持一个清楚的焦点",
+    "让像素主体和立体空间共用光影",
+    "让机制相关的物件易于辨认"
+  ],
+  "final_prompt": "Use case: infographic-story, original cover illustration, exact wide 2.35:1 composition for a Chinese developer article. Theme: 在物流报价 HTTP 调用中安排重试、总超时和断路器，用固定故障场景验证。 Summary angle: 一次报价请求可以再走几趟，但闸门和总计时约束了尝试范围。 Main metaphor: 一条带计时器和闸门的包裹复送轨道. One dominant focal subject: 向下游投递的二维像素黄色报价包裹, 单个报价包裹进入短回路，计时器和后方闸门控制继续还是停止. Composition: 中央为卡住的报价包裹与机械闸门，前缘是短尝试回路，后景留出安静的出站区域. Show exactly these narrative beats in a single grounded physical space:\n- One pixel parcel faces a small red stop marker at a downstream delivery window\n- A small physical return loop beside a single grounded clock\n- A sturdy closed barrier reserves one lane near the parcel\nOriginal tiny order-processing workshop series, slightly elevated three-quarter camera. Emphasize intentional flat pixel sprites and etched pixel objects, on crisp volumetric floor surfaces with shared upper-left directional window light, visible ground contact shadows, foreground edging and grounded background machinery, large silhouettes at thumbnail size. Use the whole horizontal canvas with a 6% safe margin. Style: editorial technical illustration; 2D pixel-art subjects with crisp stepped silhouettes and deliberate pixel clusters, integrated into a volumetric 3D environment with stylized pixel-textured surfaces, coherent perspective and foreground-midground-background depth, shared directional lighting and grounded contact/cast shadows, a sharp focal plane with restrained depth of field where helpful, controlled highlights and subtle atmospheric separation, a scene-specific palette, readable at thumbnail size; no voxel-built characters, no smooth plastic figurines, no full-frame mosaic filter, no excessive bloom or blur. Palette: burgundy red, brass amber, deep desaturated navy, ochre. Visible information may use meaningful physical objects, abstract marks or check symbols. Text-free art: no letters, digits, labels, text or title. No logos, watermark, imaginary UI, screenshot, chart, metric, code rain, HUD, figurines, brand, character or studio imitation. Do not render the written prompt."
+}
