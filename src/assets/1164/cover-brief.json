@@ -1,0 +1,54 @@
+{
+  "article_title": "FusionCache｜热点订单的缓存与回源",
+  "cover_type": "architecture",
+  "core_theme": "用内存和 Redis 缓存订单详情，并控制同键并发查询和可复用的旧值。",
+  "reader_takeaway": "能分别复现内存命中、Redis 命中、并发回源和过期快照回退。",
+  "summary_angle": "许多请求在柜台集中，让同一张热单的补货尽量只走一趟深处的档案库。",
+  "narrative_flow": "layered reveal",
+  "information_blocks": [
+    {
+      "role": "mechanism",
+      "source_anchor": "Step By Step：L1 内存 + 可选 L2 Redis",
+      "visual_idea": "A clear near desk and a larger shared middle cabinet occupy distinct depth planes"
+    },
+    {
+      "role": "mechanism",
+      "source_anchor": "Cache Stampede：同一实例同键请求合并",
+      "visual_idea": "Several small pixel request tokens queue on a single lane at front, one card advances to the far aisle"
+    },
+    {
+      "role": "takeaway",
+      "source_anchor": "Fail-Safe：已有过期条目可在限期内复用",
+      "visual_idea": "A visibly faded spare card stays in a marked recess of the front shelf"
+    }
+  ],
+  "main_metaphor": "前台快取柜、共享备货层与深处档案库",
+  "primary_subject": "中央前台上的二维像素订单卡和并排的请求小牌",
+  "subject_action": "多张请求小牌围着同一张订单卡，后台仅一条回源通道贯穿共享备货层",
+  "composition": "三维工坊从前台向远端纵深展开；前台位于中景焦平面，稍后是共享柜，远端是单一路径可达的档案库",
+  "base_style": "isometric conceptual systems scene",
+  "selected_style": "HD-2D",
+  "selected_style_prompt_descriptor": "2D pixel-art subjects with crisp stepped silhouettes and deliberate pixel clusters, integrated into a volumetric 3D environment with stylized pixel-textured surfaces, coherent perspective and foreground-midground-background depth, shared directional lighting and grounded contact/cast shadows, a sharp focal plane with restrained depth of field where helpful, controlled highlights and subtle atmospheric separation, a scene-specific palette, readable at thumbnail size; no voxel-built characters, no smooth plastic figurines, no full-frame mosaic filter, no excessive bloom or blur",
+  "selected_style_reason": "采用仓库默认 HD-2D 风格，用同一微缩订单工坊延续系列识别，用本篇独有的工序表现机制。",
+  "style_safety_note": "用二维像素主体、三维微缩空间与共同光源定义风格，所有场景与素材均为原创。",
+  "allowed_visible_text": [],
+  "color_palette": [
+    "deep teal",
+    "mint green",
+    "warm golden amber",
+    "petrol blue"
+  ],
+  "avoid": [
+    "英文口号、标题、假界面和伪造数据",
+    "悬浮芯片、塑料玩偶、强虚化",
+    "通用机器人、代码雨、赛博朋克背景"
+  ],
+  "reference_strategy": "纯文本生成",
+  "draft_goal": "主视觉能独立说明前台快取柜、共享备货层与深处档案库的功能，缩小后仍可看出许多请求在柜台集中，让同一张热单的补货尽量只走一趟深处的档案库。",
+  "revision_targets": [
+    "保持一个清楚的焦点",
+    "让像素主体和立体空间共用光影",
+    "让机制相关的物件易于辨认"
+  ],
+  "final_prompt": "Use case: infographic-story, original cover illustration, exact wide 2.35:1 composition for a Chinese developer article. Theme: 用内存和 Redis 缓存订单详情，并控制同键并发查询和可复用的旧值。 Summary angle: 许多请求在柜台集中，让同一张热单的补货尽量只走一趟深处的档案库。 Main metaphor: 前台快取柜、共享备货层与深处档案库. One dominant focal subject: 中央前台上的二维像素订单卡和并排的请求小牌, 多张请求小牌围着同一张订单卡，后台仅一条回源通道贯穿共享备货层. Composition: 三维工坊从前台向远端纵深展开；前台位于中景焦平面，稍后是共享柜，远端是单一路径可达的档案库. Show exactly these narrative beats in a single grounded physical space:\n- A clear near desk and a larger shared middle cabinet occupy distinct depth planes\n- Several small pixel request tokens queue on a single lane at front, one card advances to the far aisle\n- A visibly faded spare card stays in a marked recess of the front shelf\nOriginal tiny order-processing workshop series, slightly elevated three-quarter camera. Emphasize intentional flat pixel sprites and etched pixel objects, on crisp volumetric floor surfaces with shared upper-left directional window light, visible ground contact shadows, foreground edging and grounded background machinery, large silhouettes at thumbnail size. Use the whole horizontal canvas with a 6% safe margin. Style: isometric conceptual systems scene; 2D pixel-art subjects with crisp stepped silhouettes and deliberate pixel clusters, integrated into a volumetric 3D environment with stylized pixel-textured surfaces, coherent perspective and foreground-midground-background depth, shared directional lighting and grounded contact/cast shadows, a sharp focal plane with restrained depth of field where helpful, controlled highlights and subtle atmospheric separation, a scene-specific palette, readable at thumbnail size; no voxel-built characters, no smooth plastic figurines, no full-frame mosaic filter, no excessive bloom or blur. Palette: deep teal, mint green, warm golden amber, petrol blue. Visible information may use meaningful physical objects, abstract marks or check symbols. Text-free art: no letters, digits, labels, text or title. No logos, watermark, imaginary UI, screenshot, chart, metric, code rain, HUD, figurines, brand, character or studio imitation. Do not render the written prompt."
+}
