@@ -1,0 +1,54 @@
+{
+  "article_title": "FluentValidation｜一次返回下单错误",
+  "cover_type": "tutorial",
+  "core_theme": "在 Minimal API 中校验订单和每一条商品明细，把错误按字段一次性返回。",
+  "reader_takeaway": "能接入 ValidateAsync 并从 400 响应定位到具体明细字段。",
+  "summary_angle": "同一张订单上的多处错误在一座质检台汇合，可用的订单才进入受理路径。",
+  "narrative_flow": "conflict-to-resolution",
+  "information_blocks": [
+    {
+      "role": "problem",
+      "source_anchor": "ASP.NET Core / Minimal APIs：请求体包含多个错误字段",
+      "visual_idea": "Several unchecked pixel order slips in a shallow feed tray"
+    },
+    {
+      "role": "mechanism",
+      "source_anchor": "Manual Validation：ValidateAsync 并收集按属性路径组织的错误",
+      "visual_idea": "One central pixel order card under a pool of directional light, with three tiny red markers precisely attached to its lines"
+    },
+    {
+      "role": "takeaway",
+      "source_anchor": "本篇验证：一份 400 响应列出多处错误",
+      "visual_idea": "The marked order card points into a return tray; a clean separate slip points to a small outbound rail"
+    }
+  ],
+  "main_metaphor": "微缩仓库的订单检查台",
+  "primary_subject": "带红色定位标记的二维像素订单卡片",
+  "subject_action": "卡片从入件槽进入台面，多个红色定位标记汇在一个返件盘，右侧一张合格订单继续移动",
+  "composition": "中央检验灯下的订单卡是唯一视觉焦点，左侧摆入件槽，右侧返件盘和出库口前后错开",
+  "base_style": "editorial technical illustration",
+  "selected_style": "HD-2D",
+  "selected_style_prompt_descriptor": "2D pixel-art subjects with crisp stepped silhouettes and deliberate pixel clusters, integrated into a volumetric 3D environment with stylized pixel-textured surfaces, coherent perspective and foreground-midground-background depth, shared directional lighting and grounded contact/cast shadows, a sharp focal plane with restrained depth of field where helpful, controlled highlights and subtle atmospheric separation, a scene-specific palette, readable at thumbnail size; no voxel-built characters, no smooth plastic figurines, no full-frame mosaic filter, no excessive bloom or blur",
+  "selected_style_reason": "采用仓库默认 HD-2D 风格，用同一微缩订单工坊延续系列识别，用本篇独有的工序表现机制。",
+  "style_safety_note": "用二维像素主体、三维微缩空间与共同光源定义风格，所有场景与素材均为原创。",
+  "allowed_visible_text": [],
+  "color_palette": [
+    "warm butter yellow",
+    "forest teal",
+    "brick red",
+    "ink brown"
+  ],
+  "avoid": [
+    "英文口号、标题、假界面和伪造数据",
+    "悬浮芯片、塑料玩偶、强虚化",
+    "通用机器人、代码雨、赛博朋克背景"
+  ],
+  "reference_strategy": "纯文本生成",
+  "draft_goal": "主视觉能独立说明微缩仓库的订单检查台的功能，缩小后仍可看出同一张订单上的多处错误在一座质检台汇合，可用的订单才进入受理路径。",
+  "revision_targets": [
+    "保持一个清楚的焦点",
+    "让像素主体和立体空间共用光影",
+    "让机制相关的物件易于辨认"
+  ],
+  "final_prompt": "Use case: infographic-story, original cover illustration, exact wide 2.35:1 composition for a Chinese developer article. Theme: 在 Minimal API 中校验订单和每一条商品明细，把错误按字段一次性返回。 Summary angle: 同一张订单上的多处错误在一座质检台汇合，可用的订单才进入受理路径。 Main metaphor: 微缩仓库的订单检查台. One dominant focal subject: 带红色定位标记的二维像素订单卡片, 卡片从入件槽进入台面，多个红色定位标记汇在一个返件盘，右侧一张合格订单继续移动. Composition: 中央检验灯下的订单卡是唯一视觉焦点，左侧摆入件槽，右侧返件盘和出库口前后错开. Show exactly these narrative beats in a single grounded physical space:\n- Several unchecked pixel order slips in a shallow feed tray\n- One central pixel order card under a pool of directional light, with three tiny red markers precisely attached to its lines\n- The marked order card points into a return tray; a clean separate slip points to a small outbound rail\nOriginal tiny order-processing workshop series, slightly elevated three-quarter camera. Emphasize intentional flat pixel sprites and etched pixel objects, on crisp volumetric floor surfaces with shared upper-left directional window light, visible ground contact shadows, foreground edging and grounded background machinery, large silhouettes at thumbnail size. Use the whole horizontal canvas with a 6% safe margin. Style: editorial technical illustration; 2D pixel-art subjects with crisp stepped silhouettes and deliberate pixel clusters, integrated into a volumetric 3D environment with stylized pixel-textured surfaces, coherent perspective and foreground-midground-background depth, shared directional lighting and grounded contact/cast shadows, a sharp focal plane with restrained depth of field where helpful, controlled highlights and subtle atmospheric separation, a scene-specific palette, readable at thumbnail size; no voxel-built characters, no smooth plastic figurines, no full-frame mosaic filter, no excessive bloom or blur. Palette: warm butter yellow, forest teal, brick red, ink brown. Visible information may use meaningful physical objects, abstract marks or check symbols. Text-free art: no letters, digits, labels, text or title. No logos, watermark, imaginary UI, screenshot, chart, metric, code rain, HUD, figurines, brand, character or studio imitation. Do not render the written prompt."
+}
