@@ -1,0 +1,68 @@
+{
+  "article_title": ".NET 单仓按变更构建：dotnet-affected 方案",
+  "cover_type": "tutorial",
+  "core_theme": "在 .NET 单仓的多应用 CI 流水线前增加基于 dotnet-affected 与 MSBuild 项目图的判定阶段，只构建和部署真正受变更影响的应用，同时用构建历史 API 与 always-build.txt 避免漏部署。",
+  "reader_takeaway": "学会用 dotnet-affected、is-affected.sh 和 always-build.txt 在 Azure Pipelines 中跳过未受影响的流水线，减少代理排队时间。",
+  "summary_angle": "用一座基于 MSBuild 项目图的前置闸口拦下未受变更影响的流水线，只放行真正受影响的那一条构建轨道。",
+  "narrative_flow": "conflict-to-resolution",
+  "information_blocks": [
+    {
+      "role": "problem",
+      "source_anchor": "Introduction: 41 pipeline runs in one week, 36 built and deployed untouched apps",
+      "visual_idea": "多条并排的冷灰蓝色微缩流水线轨道处于停靠跳过状态，对应大多数未被改动波及的应用",
+      "visible_label": "跳过无关",
+      "numeric_fact": "36/41"
+    },
+    {
+      "role": "mechanism",
+      "source_anchor": "What dotnet-affected Does & CheckAffected stage",
+      "visual_idea": "画面中央的调度台与二维像素工程师查看亮着青绿连线的微缩项目依赖节点图，切换道岔开关",
+      "visible_label": "项目图判定"
+    },
+    {
+      "role": "takeaway",
+      "source_anchor": "The Results: over 50% runs skipped, only affected app builds and deploys",
+      "visual_idea": "右侧仅一条被暖琥珀光照亮的构建轨道穿过闸口，运送已打包的像素货物箱",
+      "visible_label": "只构建变更"
+    }
+  ],
+  "main_metaphor": "微缩多轨编组站与项目图谱闸口：改变全线发车的做法，由中央项目图谱闸口根据依赖关系只点亮并放行受影响的一条构建轨道。",
+  "primary_subject": "一位二维像素风格的构建调度工程师与中央项目图谱闸口调度台，位于多条平行微缩构建轨道的交汇处",
+  "subject_action": "二维像素工程师站在立体工坊地面上拉动道岔拉杆，参照台面上的微缩依赖连线只开启一条暖光轨道，其余轨道保持熄灯停靠",
+  "composition": "轻微俯视的三分之四视角，2.35:1 宽幅横向叙事。前景下缘用低矮的像素化轨道护栏建立景深；中景保持清晰锐利，居中偏左呈现停靠的冷色调多轨，中央是像素工程师与项目图谱闸口，右侧是一条被暖光照亮的通行构建轨道；远景柔和分离出工坊货架与墙面。",
+  "base_style": "editorial technical illustration",
+  "selected_style": "HD-2D",
+  "selected_style_prompt_descriptor": "2D pixel-art subjects with crisp stepped silhouettes and deliberate pixel clusters, integrated into a volumetric 3D environment with stylized pixel-textured surfaces, coherent perspective and foreground-midground-background depth, shared directional lighting and grounded contact/cast shadows, a sharp focal plane with restrained depth of field where helpful, controlled highlights and subtle atmospheric separation, a scene-specific palette, readable at thumbnail size; no voxel-built characters, no smooth plastic figurines, no full-frame mosaic filter, no excessive bloom or blur",
+  "selected_style_reason": "采用仓库默认 HD-2D 风格，用二维像素调度员与三维微缩多轨编组工坊直观呈现按变更放行的构建机制。",
+  "style_safety_note": "以二维像素轮廓、三维微缩空间、风格化材质与共同光影特征描述，不复刻任何具体游戏场景、角色或第三方美术素材。",
+  "allowed_visible_text": ["跳过无关", "项目图判定", "只构建变更", "36/41"],
+  "color_palette": [
+    "deep slate blue (workshop floor and paused tracks)",
+    "warm amber orange (active affected track and key directional light)",
+    "crisp teal (project graph links and gate indicator)",
+    "soft off-white (structural accents and small label chips)"
+  ],
+  "avoid": [
+    "poster title",
+    "long sentences",
+    "English slogans",
+    "UI screenshots",
+    "dashboards",
+    "fake terminal output",
+    "fake code rain",
+    "floating chips",
+    "cyberpunk neon",
+    "voxel-built characters",
+    "smooth plastic figurines",
+    "full-frame mosaic filter",
+    "excessive bloom or blur"
+  ],
+  "reference_strategy": "纯文本生成，首轮验证多轨停靠与单轨放行的叙事反差以及 HD-2D 像素主体与三维工坊光影融合度。",
+  "draft_goal": "验证 2.35:1 宽幅下中央像素工程师与项目图闸口、左侧多轨停靠、右侧单轨暖光通行的三段叙事与标签清晰度。",
+  "revision_targets": [
+    "确保二维像素工程师和物件保留清晰像素轮廓而非光滑塑料玩偶",
+    "确保 3 个中文短标签清晰准确且无乱码或多余英文",
+    "加强冷色停靠轨道与暖色放行轨道的明暗冷暖对比"
+  ],
+  "final_prompt": "Use case: infographic-story\nAsset type: wide cover infographic illustration for a Chinese tech blog article, aspect ratio 2.35:1\nPrimary request: Create a wide cinematic infographic-story cover illustration that summarizes the article. Theme: selective building in a .NET monorepo using dotnet-affected and the MSBuild project graph so untouched app pipelines are skipped while only affected pipelines build and deploy. The reader should quickly feel how a lightweight project-graph gate stops wasted CI runs.\n\nSummary angle: A central project-graph gate halts untouched parallel build tracks and opens only the single track affected by a code change.\nNarrative flow: conflict-to-resolution. In a 2.35:1 frame, keep one dominant focal subject and 3 supporting narrative beats moving left to right. Each beat maps to the article's information blocks rather than generic decoration.\nInformation blocks:\n- Beat 1 (left, problem): multiple parallel slate-blue miniature conveyor tracks paused at closed barriers with small muted indicators, showing untouched apps skipped; small clean chip label \"跳过无关\" and compact number chip \"36/41\".\n- Beat 2 (center, mechanism): a 2D pixel-art build engineer at a volumetric 3D control gate pulling a track switch while inspecting a glowing teal miniature node-link map etched on the desk; small clean chip label \"项目图判定\".\n- Beat 3 (right, takeaway): a single track illuminated in warm amber light passing cleanly through the open gate, carrying a crisp pixel-art build crate forward; small clean chip label \"只构建变更\".\n\nMain metaphor: A miniature multi-track rail/conveyor marshaling workshop with a central dependency-graph switch gate that pauses idle tracks and routes only the affected build line.\nSubject: a flat 2D pixel-art build engineer and a central project-graph switch gate standing at the junction of parallel miniature build tracks.\nComposition/framing: slightly elevated three-quarter camera angle in a wide 2.35:1 frame. Low pixel-textured guardrails frame the foreground edge; the midground stays sharp across the paused left tracks, central pixel engineer and switch gate, and the single lit right track; workshop shelves and wall recede softly in the background.\nScene integration: the flat 2D pixel-art engineer, switch lever, and build crates sit firmly on the volumetric 3D workshop floor and track beds with crisp grounded contact shadows and cast shadows. A warm amber directional key light from the upper right illuminates the active track and casts consistent highlights across the central gate and engineer, while cool slate ambient light fills the paused tracks on the left. The glowing teal dependency map subtly lights the nearby desk surface.\nStyle/medium: combine editorial technical illustration with the selected visual style descriptor: 2D pixel-art subjects with crisp stepped silhouettes and deliberate pixel clusters, integrated into a volumetric 3D environment with stylized pixel-textured surfaces, coherent perspective and foreground-midground-background depth, shared directional lighting and grounded contact/cast shadows, a sharp focal plane with restrained depth of field where helpful, controlled highlights and subtle atmospheric separation, a scene-specific palette, readable at thumbnail size; no voxel-built characters, no smooth plastic figurines, no full-frame mosaic filter, no excessive bloom or blur. Stylized, polished, editorial, visually strong, and clearly readable as an infographic-style summary cover. Do not imitate a specific brand, studio, or living artist.\nColor palette: deep slate blue for the workshop and paused tracks, warm amber orange for the single active track and key light, crisp teal for the dependency-graph links and gate indicator, soft off-white for small label chips.\nVisible text policy: allow only these 4 exact short labels/chips from the information blocks: \"跳过无关\", \"36/41\", \"项目图判定\", \"只构建变更\". Render Chinese characters cleanly and legibly on small subtle callout chips. No poster title, no long sentences, no English slogans, no fake UI labels, no fake chart axes, no fake architecture node names.\nConstraints: no watermark, no prompt residue, no screenshots, no dashboards, no fake diagrams, no fake charts, no fake terminal output, no fabricated metrics, no unrelated icon collage, no decorative clutter.\nAvoid: poster title, long sentences, English slogans, UI screenshots, dashboards, fake terminal output, fake code rain, floating chips, cyberpunk neon, voxel-built characters, smooth plastic figurines, full-frame mosaic filter, excessive bloom or blur."
+}
