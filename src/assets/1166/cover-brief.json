@@ -1,0 +1,49 @@
+{
+  "article_title": "OpenTelemetry｜追踪一次报价超时",
+  "cover_type": "architecture",
+  "core_theme": "采集日志、指标和追踪，再用 Trace ID 定位订单 API 与报价服务之间的慢调用。",
+  "reader_takeaway": "在同一条真实请求中把服务耗时与日志对应起来。",
+  "summary_angle": "追踪像穿过两个工位的同色线索，慢的那一站有证据可寻。",
+  "narrative_flow": "3-beat process",
+  "information_blocks": [
+    {
+      "role": "mechanism",
+      "source_anchor": "OpenTelemetry Getting Started：从 ASP.NET Core 和 HttpClient 采集追踪",
+      "visual_idea": "The same glowing pixel trail connects two grounded workstations"
+    },
+    {
+      "role": "evidence",
+      "source_anchor": "Logs Correlation：日志带 Trace ID 和 Span ID",
+      "visual_idea": "A small paper slip with a matching abstract pattern sits at the slow station"
+    },
+    {
+      "role": "takeaway",
+      "source_anchor": "本篇观察：沿订单入站和报价调用找出等待位置",
+      "visual_idea": "A raised amber work light isolates the delayed middle station without metrics or labels"
+    }
+  ],
+  "main_metaphor": "微缩作业车间中跨两站的请求轨迹",
+  "primary_subject": "同一条二维像素琥珀光迹上的订单信封",
+  "subject_action": "一条连续短光迹经过两个立体工作站，中央的报价站留下明显的等待刻痕",
+  "composition": "左低右高的轻斜侧视，两站同处一个三维车间，镜头聚焦中间的慢站而非墙面",
+  "base_style": "isometric conceptual systems scene",
+  "selected_style": "HD-2D",
+  "selected_style_prompt_descriptor": "2D pixel-art subjects with crisp stepped silhouettes and deliberate pixel clusters, integrated into a volumetric 3D environment with stylized pixel-textured surfaces, coherent perspective and foreground-midground-background depth, shared directional lighting and grounded contact/cast shadows, a sharp focal plane with restrained depth of field where helpful, controlled highlights and subtle atmospheric separation, a scene-specific palette, readable at thumbnail size; no voxel-built characters, no smooth plastic figurines, no full-frame mosaic filter, no excessive bloom or blur",
+  "selected_style_reason": "采用仓库默认 HD-2D 风格，用同一微缩订单工坊延续系列识别，用本篇独有的工序表现机制。",
+  "style_safety_note": "用二维像素主体、三维微缩空间与共同光源定义风格，所有场景与素材均为原创。",
+  "allowed_visible_text": [],
+  "color_palette": ["midnight teal", "turquoise", "soft amber", "dark violet"],
+  "avoid": [
+    "英文口号、标题、假界面和伪造数据",
+    "悬浮芯片、塑料玩偶、强虚化",
+    "通用机器人、代码雨、赛博朋克背景"
+  ],
+  "reference_strategy": "纯文本生成",
+  "draft_goal": "主视觉能独立说明微缩作业车间中跨两站的请求轨迹的功能，缩小后仍可看出追踪像穿过两个工位的同色线索，慢的那一站有证据可寻。",
+  "revision_targets": [
+    "保持一个清楚的焦点",
+    "让像素主体和立体空间共用光影",
+    "让机制相关的物件易于辨认"
+  ],
+  "final_prompt": "Use case: infographic-story, original cover illustration, exact wide 2.35:1 composition for a Chinese developer article. Theme: 采集日志、指标和追踪，再用 Trace ID 定位订单 API 与报价服务之间的慢调用。 Summary angle: 追踪像穿过两个工位的同色线索，慢的那一站有证据可寻。 Main metaphor: 微缩作业车间中跨两站的请求轨迹. One dominant focal subject: 同一条二维像素琥珀光迹上的订单信封, 一条连续短光迹经过两个立体工作站，中央的报价站留下明显的等待刻痕. Composition: 左低右高的轻斜侧视，两站同处一个三维车间，镜头聚焦中间的慢站而非墙面. Show exactly these narrative beats in a single grounded physical space:\n- The same glowing pixel trail connects two grounded workstations\n- A small paper slip with a matching abstract pattern sits at the slow station\n- A raised amber work light isolates the delayed middle station without metrics or labels\nOriginal tiny order-processing workshop series, slightly elevated three-quarter camera. Emphasize intentional flat pixel sprites and etched pixel objects, on crisp volumetric floor surfaces with shared upper-left directional window light, visible ground contact shadows, foreground edging and grounded background machinery, large silhouettes at thumbnail size. Use the whole horizontal canvas with a 6% safe margin. Style: isometric conceptual systems scene; 2D pixel-art subjects with crisp stepped silhouettes and deliberate pixel clusters, integrated into a volumetric 3D environment with stylized pixel-textured surfaces, coherent perspective and foreground-midground-background depth, shared directional lighting and grounded contact/cast shadows, a sharp focal plane with restrained depth of field where helpful, controlled highlights and subtle atmospheric separation, a scene-specific palette, readable at thumbnail size; no voxel-built characters, no smooth plastic figurines, no full-frame mosaic filter, no excessive bloom or blur. Palette: midnight teal, turquoise, soft amber, dark violet. Visible information may use meaningful physical objects, abstract marks or check symbols. Text-free art: no letters, digits, labels, text or title. No logos, watermark, imaginary UI, screenshot, chart, metric, code rain, HUD, figurines, brand, character or studio imitation. Do not render the written prompt."
+}
